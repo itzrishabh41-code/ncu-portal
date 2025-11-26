@@ -1,0 +1,118 @@
+
+import { Student, Course, ClassSession, Assignment, FeeRecord, ExamResult, Notification, Announcement } from './types';
+
+export const CURRENT_STUDENT: Student = {
+  id: '25CSU078',
+  name: 'Hanu Vishnoi',
+  program: 'B.Tech Cyber Security',
+  semester: 2,
+  email: 'hanu25csu078@ncuindia.edu',
+  phone: '+91 96252 01893',
+  cgpa: 8.4,
+  avatar: 'https://picsum.photos/200/200',
+  dob: '2006-11-10'
+};
+
+export const COURSES: Course[] = [
+  {
+    id: 'CS101',
+    code: 'CSL101',
+    name: 'Programming in C',
+    professor: 'Dr. Sarah Khan',
+    professorEmail: 'sarah.khan@ncuindia.edu',
+    professorCabin: 'Block A, Room 305',
+    professorOfficeHours: 'Mon, Wed 14:00 - 15:00',
+    credits: 4,
+    attendance: 85,
+    totalClasses: 40,
+    attendedClasses: 34,
+    syllabus: ['Introduction to C', 'Control Structures', 'Arrays & Strings', 'Pointers', 'File Handling']
+  },
+  {
+    id: 'CS102',
+    code: 'CSL102',
+    name: 'Web Fundamentals',
+    professor: 'Prof. Rahul Verma',
+    professorEmail: 'rahul.verma@ncuindia.edu',
+    professorCabin: 'Block C, Room 210',
+    professorOfficeHours: 'Tue, Thu 11:00 - 12:00',
+    credits: 3,
+    attendance: 72,
+    totalClasses: 36,
+    attendedClasses: 26,
+    syllabus: ['HTML5 Basics', 'CSS Styling', 'JavaScript Intro', 'DOM Manipulation', 'Responsive Design']
+  },
+  {
+    id: 'MAT104',
+    code: 'MAT104',
+    name: 'Algebra & Calculus',
+    professor: 'Dr. Anjali Gupta',
+    professorEmail: 'anjali.gupta@ncuindia.edu',
+    professorCabin: 'Block B, Room 104',
+    professorOfficeHours: 'Wed, Fri 10:00 - 11:00',
+    credits: 4,
+    attendance: 92,
+    totalClasses: 42,
+    attendedClasses: 39,
+    syllabus: ['Matrices', 'Vector Spaces', 'Differential Calculus', 'Integral Calculus']
+  },
+  {
+    id: 'EVS101',
+    code: 'EVS101',
+    name: 'Environmental Science',
+    professor: 'Mr. Vikram Singh',
+    professorEmail: 'vikram.singh@ncuindia.edu',
+    professorCabin: 'Block A, Room 202',
+    professorOfficeHours: 'Mon, Thu 15:00 - 16:00',
+    credits: 2,
+    attendance: 65,
+    totalClasses: 28,
+    attendedClasses: 18,
+    syllabus: ['Ecosystems', 'Biodiversity', 'Environmental Pollution', 'Social Issues', 'Human Population']
+  }
+];
+
+export const TIMETABLE: ClassSession[] = [
+  { id: '1', courseId: 'CS101', day: 'Monday', time: '09:00 AM - 10:00 AM', room: 'LH-101', type: 'Lecture' },
+  { id: '2', courseId: 'CS102', day: 'Monday', time: '10:00 AM - 11:00 AM', room: 'LH-102', type: 'Lecture' },
+  { id: '3', courseId: 'MAT104', day: 'Tuesday', time: '09:00 AM - 11:00 AM', room: 'LH-205', type: 'Lecture' },
+  { id: '4', courseId: 'EVS101', day: 'Wednesday', time: '02:00 PM - 03:00 PM', room: 'LH-103', type: 'Lecture' },
+  { id: '5', courseId: 'CS101', day: 'Thursday', time: '11:00 AM - 01:00 PM', room: 'LAB-1', type: 'Lab' },
+  { id: '6', courseId: 'CS102', day: 'Friday', time: '10:00 AM - 11:00 AM', room: 'LAB-2', type: 'Lab' },
+];
+
+export const ASSIGNMENTS: Assignment[] = [
+  { id: 'A1', courseId: 'CS101', title: 'Pointers & Arrays Project', dueDate: '2025-05-15', status: 'Pending', type: 'Assignment', maxScore: 20 },
+  { id: 'A2', courseId: 'CS102', title: 'Personal Portfolio Page', dueDate: '2025-05-10', status: 'Submitted', type: 'Assignment', maxScore: 50 },
+  { id: 'A3', courseId: 'MAT104', title: 'Calculus Problem Set', dueDate: '2025-04-20', status: 'Graded', type: 'Assignment', score: 18, maxScore: 20 },
+  { id: 'Q1', courseId: 'CS101', title: 'C Memory Management Quiz', dueDate: '2025-05-18', status: 'Pending', type: 'Quiz', maxScore: 10, duration: '30 mins' },
+  { id: 'Q2', courseId: 'EVS101', title: 'Biodiversity Quiz', dueDate: '2025-05-05', status: 'Submitted', type: 'Quiz', maxScore: 15, duration: '20 mins', score: 12 },
+];
+
+export const FEES: FeeRecord[] = [
+  { id: 'F1', semester: 'Semester 1', amount: 135000, dueDate: '2024-07-10', status: 'Paid', paymentDate: '2024-07-05' },
+  { id: 'F2', semester: 'Semester 2', amount: 135000, dueDate: '2025-01-10', status: 'Pending' },
+];
+
+export const EXAM_RESULTS: ExamResult[] = [
+  { courseId: 'CS101', midTerm: 22, endTerm: 0, grade: 'NA' },
+  { courseId: 'CS102', midTerm: 18, endTerm: 0, grade: 'NA' },
+  { courseId: 'MAT104', midTerm: 24, endTerm: 0, grade: 'NA' },
+  { courseId: 'EVS101', midTerm: 15, endTerm: 0, grade: 'NA' },
+];
+
+export const NOTIFICATIONS: Notification[] = [
+  { id: '1', title: 'Class Cancelled', message: 'EVS101 lecture today at 2 PM is cancelled due to faculty meeting.', time: '2 hours ago', type: 'alert', read: false },
+  { id: '2', title: 'Assignment Reminder', message: 'Web Fundamentals Portfolio is due in 2 days. Don\'t forget to submit.', time: '5 hours ago', type: 'warning', read: false },
+  { id: '3', title: 'Library Book Due', message: 'Please return "Clean Code" by tomorrow to avoid fines.', time: '1 day ago', type: 'info', read: true },
+  { id: '4', title: 'Fee Payment Received', message: 'Payment of ₹1,35,000 for Semester 1 has been successfully processed.', time: '2 days ago', type: 'success', read: true },
+];
+
+export const ANNOUNCEMENTS: Announcement[] = [
+  { id: 'AN1', title: 'University Annual Fest "Momentum 2025"', date: '2025-05-20', category: 'Event', content: 'The annual cultural fest is back! Registrations open for dance, music, and drama events.', priority: 'High' },
+  { id: 'AN2', title: 'End Semester Exam Schedule', date: '2025-05-15', category: 'Academic', content: 'The tentative datesheet for End Semester Exams has been released. Exams start from June 10th.', priority: 'High' },
+  { id: 'AN3', title: 'Library Renovation', date: '2025-05-01', category: 'Administrative', content: 'The 2nd floor of the library will be closed for renovation next week.', priority: 'Normal' },
+  { id: 'AN4', title: 'Cyber Security Workshop', date: '2025-05-12', category: 'Academic', content: 'Guest lecture by Mr. Rajat Sharma from Microsoft on Ethical Hacking.', priority: 'Normal' }
+];
+
+export const DAYS_OF_WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
